@@ -64,8 +64,10 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleLightContent</string>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
-	<true/>
+	<false/>
 	<key>NSFaceIDUsageDescription</key>
 	<string>Cho phép sử dụng Face ID để mở khoá nhanh tài khoản WSoftPro CRM</string>
 	<key>NSCameraUsageDescription</key>

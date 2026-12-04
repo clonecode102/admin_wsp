@@ -2,6 +2,7 @@
   "appId": "com.wsoftpro.crm",
   "appName": "WSoftPro CRM",
   "webDir": "dist",
+  "backgroundColor": "#262837",
   "server": {
     "url": "https://admin.wsoftpro.com",
     "allowNavigation": [
@@ -9,7 +10,7 @@
     ]
   },
   "ios": {
-    "appendUserAgent": "WSoftProApp",
-    "contentInset": "automatic"
+    "appendUserAgent": "WSoftProApp/2",
+    "contentInset": "never"
   }
 }
