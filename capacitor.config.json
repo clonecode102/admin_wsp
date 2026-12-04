@@ -1,0 +1,15 @@
+{
+  "appId": "com.wsoftpro.crm",
+  "appName": "WSoftPro CRM",
+  "webDir": "dist",
+  "server": {
+    "url": "https://admin.wsoftpro.com",
+    "allowNavigation": [
+      "*"
+    ]
+  },
+  "ios": {
+    "appendUserAgent": "WSoftProApp",
+    "contentInset": "automatic"
+  }
+}
